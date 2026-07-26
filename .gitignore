@@ -1,0 +1,9 @@
+# Ignorar pastas de compilacao
+bin/
+obj/
+
+# Ignorar arquivos temporarios do Code::Blocks e executaveis
+*.layout
+*.depend
+*.exe
+*.o
